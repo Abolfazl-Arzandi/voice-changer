@@ -1,0 +1,8 @@
+# Personal voice recordings — never commit
+recordings/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
