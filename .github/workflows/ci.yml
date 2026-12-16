@@ -1,0 +1,27 @@
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install PortAudio (sounddevice system dependency)
+        run: sudo apt-get update && sudo apt-get install -y libportaudio2
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Byte-compile
+        run: python -m py_compile voice_changer.py
+
+      # --help exercises argument parsing (all presets) and exits
+      # before any audio device is opened, so it is CI-safe.
+      - name: CLI smoke test
+        run: python voice_changer.py --help

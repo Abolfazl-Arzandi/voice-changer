@@ -1,5 +1,9 @@
 # 🎙️ VoiceMask — Real-Time Voice Changer
 
+[![CI](https://github.com/Abolfazl-Arzandi/voice-changer/actions/workflows/ci.yml/badge.svg)](https://github.com/Abolfazl-Arzandi/voice-changer/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)]()
+
 A fully local, free desktop app (Python) that changes your **voice tone and character in real time** — deep, chipmunk, old man, robot — while every word stays perfectly clear and intelligible. All processing happens on your own machine: no account, no API keys, no audio ever leaves your computer.
 
 > 📖 نسخه‌ی فارسی: [README_FA.md](README_FA.md)
